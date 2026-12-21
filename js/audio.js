@@ -253,6 +253,10 @@ export class AudioManager {
         // "Plop" elástico de bolsita de fruta
         this.tone(310, 640, 0.085, 'triangle', 0.17);
         break;
+      case 'click':
+        // Clic suave y amable para toggles del HUD / mando
+        this.tone(680, 920, 0.055, 'sine', 0.16);
+        break;
       case 'splash':
         // "Splash" jugoso de puré de fruta
         this.tone(440, 175, 0.09, 'sine', 0.18);

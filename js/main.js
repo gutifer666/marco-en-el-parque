@@ -19,6 +19,8 @@ class Game {
     this.input = new InputManager(canvas, {
       onFirstInteraction: () => this.audio.unlock(),
       onTogglePause: () => this.togglePause(),
+      onToggleAutoFire: () => this.toggleAutoFire(true),
+      onGamepadConnectionChange: (connected) => this.syncGamepadIndicator(connected),
     });
     this.levels = new LevelManager();
     this.entities = new EntityManager();
@@ -29,6 +31,7 @@ class Game {
     this.autoFire = CONFIG.PLAYER.AUTO_FIRE_DEFAULT;
     this.elapsedTime = 0;
     this.lowEnergyChimeTimer = 0;
+    this.autoToastTimer = 0;
     this.nearestFood = null;
     this.hudBellQueued = false;
     this.lastKeysSignature = '';
@@ -52,6 +55,8 @@ class Game {
       btnSound: document.getElementById('btn-sound'),
       btnAutoFire: document.getElementById('btn-autofire'),
       hungryBanner: document.getElementById('hungry-banner'),
+      autoToast: document.getElementById('auto-toast'),
+      gamepadIndicator: document.getElementById('gamepad-indicator'),
       loadingOverlay: document.getElementById('loading-overlay'),
       titleOverlay: document.getElementById('title-overlay'),
       btnStartGame: document.getElementById('btn-start-game'),
@@ -114,8 +119,7 @@ class Game {
 
     this.ui.btnAutoFire?.addEventListener('click', () => {
       this.audio.unlock();
-      this.autoFire = !this.autoFire;
-      this.syncAutoFireButton();
+      this.toggleAutoFire(false);
     });
 
     this.ui.btnPause?.addEventListener('click', () => {
@@ -168,6 +172,28 @@ class Game {
 
     this.syncAutoFireButton();
     this.syncSoundButton(this.audio.muted);
+    this.syncGamepadIndicator(this.input.gamepad.connected);
+  }
+
+  toggleAutoFire(onlyWhilePlaying = false) {
+    if (onlyWhilePlaying && this.mode !== 'playing') return;
+    this.autoFire = !this.autoFire;
+    this.syncAutoFireButton();
+    this.audio.playSfx('click');
+    this.showAutoFireToast();
+  }
+
+  showAutoFireToast() {
+    const toast = this.ui.autoToast;
+    if (!toast) return;
+    toast.textContent = this.autoFire ? 'Disparo Auto: SÍ' : 'Disparo Auto: NO';
+    toast.classList.toggle('is-on', this.autoFire);
+    toast.classList.remove('hidden');
+    this.autoToastTimer = 1.2;
+  }
+
+  syncGamepadIndicator(connected) {
+    this.ui.gamepadIndicator?.classList.toggle('hidden', !connected);
   }
 
   syncAutoFireButton() {
@@ -245,6 +271,8 @@ class Game {
     if (nextMode !== 'playing') {
       this.ui.hungryBanner?.classList.add('hidden');
       this.ui.btnBellFloating?.classList.add('hidden');
+      this.ui.autoToast?.classList.add('hidden');
+      this.autoToastTimer = 0;
     }
   }
 
@@ -330,8 +358,31 @@ class Game {
   update(dt) {
     this.elapsedTime += dt;
 
+    // Polling de la Web Gamepad API en cada frame (también en portada, siesta, pausa y victoria)
+    this.input.pollGamepad(performance.now());
+
+    // Aviso temporal de cambio de Disparo Automático (1,2 s)
+    if (this.autoToastTimer > 0) {
+      this.autoToastTimer = Math.max(0, this.autoToastTimer - dt);
+      if (this.autoToastTimer === 0) {
+        this.ui.autoToast?.classList.add('hidden');
+      }
+    }
+
+    const confirmPressed = this.input.consumeConfirmTrigger();
+
     if (this.mode !== 'playing') {
-      if (this.mode === 'won') {
+      if (confirmPressed) {
+        this.audio.unlock();
+        if (this.mode === 'title') {
+          this.audio.playSfx('happy');
+          this.startCampaign();
+        } else if (this.mode === 'nap') {
+          this.wakeFromNap();
+        } else if (this.mode === 'won') {
+          this.startLevel(this.currentLevelIndex + 1, true);
+        }
+      } else if (this.mode === 'won') {
         this.entities.updateParticles(dt);
       }
       return;
@@ -354,6 +405,12 @@ class Game {
       autoFire: this.autoFire,
       bellTriggered,
       audio: this.audio,
+      onMagicBellActivated: () => {
+        this.input.vibrate(
+          CONFIG.INPUT.GAMEPAD_BELL_RUMBLE_MS,
+          CONFIG.INPUT.GAMEPAD_BELL_RUMBLE_INTENSITY
+        );
+      },
       onNapTriggered: () => this.setMode('nap'),
       onReachExit: () => this.handleLevelWon(),
     });
@@ -413,7 +470,8 @@ class Game {
     const showFloatingBell =
       this.mode === 'playing' &&
       p.bellCharges > 0 &&
-      this.input.mode !== 'touch';
+      this.input.mode !== 'touch' &&
+      this.input.mode !== 'gamepad';
     this.ui.btnBellFloating?.classList.toggle('hidden', !showFloatingBell);
     if (this.ui.floatingBellCount) {
       this.ui.floatingBellCount.textContent = String(p.bellCharges);

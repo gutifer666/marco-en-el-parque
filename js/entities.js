@@ -532,7 +532,18 @@ export class EntityManager {
 
   update(
     dt,
-    { levels, viewport, moveVec, manualFire, autoFire, bellTriggered, audio, onNapTriggered, onReachExit }
+    {
+      levels,
+      viewport,
+      moveVec,
+      manualFire,
+      autoFire,
+      bellTriggered,
+      audio,
+      onMagicBellActivated,
+      onNapTriggered,
+      onReachExit,
+    }
   ) {
     const p = this.player;
 
@@ -582,8 +593,8 @@ export class EntityManager {
     p.energy = Math.max(0, p.energy - CONFIG.PLAYER.ENERGY_DRAIN_PER_SEC * dt);
 
     // 4. Timbre Mágico (onda expansiva arcoíris)
-    if (bellTriggered) {
-      this.triggerMagicBell(viewport, audio);
+    if (bellTriggered && this.triggerMagicBell(viewport, audio)) {
+      onMagicBellActivated?.();
     }
     this.updateMagicWave(dt, audio);
 

@@ -86,6 +86,21 @@
         ¡Marco necesita merienda!
       </div>
 
+      <!-- Aviso breve no intrusivo al alternar Disparo Automático (1,2 s) -->
+      <div class="auto-toast hidden" id="auto-toast" role="status">
+        Disparo Auto: SÍ
+      </div>
+
+      <!-- Icono discreto de mando DualShock conectado -->
+      <div
+        class="gamepad-indicator hidden"
+        id="gamepad-indicator"
+        title="Mando DualShock conectado"
+        aria-label="Mando conectado"
+      >
+        🎮
+      </div>
+
       <!-- Botón flotante grande del Timbre Mágico para trackpad / ratón -->
       <button
         type="button"
@@ -123,6 +138,7 @@
           </button>
           <div class="controls-hints">
             <span>⌨️ Flechas / WASD</span>
+            <span>🎮 Mando PS4</span>
             <span>👆 Pantalla táctil</span>
             <span>🖱️ Clic y mantener</span>
           </div>

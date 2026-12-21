@@ -56,11 +56,12 @@ Recorre cada parque con Marco en su triciclo, alimenta a los animales hambriento
 
 El juego detecta automáticamente el último dispositivo usado:
 
-| Dispositivo | Movimiento | Lanzar fruta | Timbre Mágico | Pausa |
-| :--- | :--- | :--- | :--- | :--- |
-| **Teclado** | `Flechas` o `WASD` | `Espacio` *(o automático ON)* | `Enter`, `Shift` o `E` | `P` o `Esc` |
-| **Pantalla táctil (Windows Touch / Tablet)** | Joystick virtual flotante (mitad izquierda) | Botón circular gigante naranja (derecha) | Botón circular gigante morado (derecha) | Botón `⏸` arriba |
-| **Trackpad / Ratón sencillo** | **Mantén pulsado** en cualquier punto del mapa para avanzar hacia el cursor | Automático ON *(o `Espacio`)* | Botón flotante gigante **"TIMBRE"** (abajo a la derecha) o icono del HUD | Botón `⏸` arriba |
+| Dispositivo | Movimiento | Lanzar fruta | Timbre Mágico | Disparo Auto | Pausa |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Mando PlayStation DualShock 4** | Palanca izquierda *(360°, deadzone 0,25)* o Cruceta D-Pad | `X` *(mantener; también inicia/reanuda)* | Gatillo `R2` *(con vibración suave)* | `Cuadrado` o `Triángulo` | `OPTIONS` |
+| **Teclado** | `Flechas` o `WASD` | `Espacio` *(o automático ON)* | `Enter`, `Shift` o `E` | Botón `Auto` en HUD | `P` o `Esc` |
+| **Pantalla táctil (Windows Touch / Tablet)** | Joystick virtual flotante (mitad izquierda) | Botón circular gigante naranja (derecha) | Botón circular gigante morado (derecha) | Botón `Auto` en HUD | Botón `⏸` arriba |
+| **Trackpad / Ratón sencillo** | **Mantén pulsado** en cualquier punto del mapa para avanzar hacia el cursor | Automático ON *(o `Espacio`)* | Botón flotante gigante **"TIMBRE"** (abajo a la derecha) o icono del HUD | Botón `Auto` en HUD | Botón `⏸` arriba |
 
 > **Consejo para peques de 4 años:** Deja el botón **`Auto: SÍ`** activado en la esquina superior derecha para que solo tenga que mover el triciclo con las flechas, el dedo o manteniendo pulsado el trackpad.
 
