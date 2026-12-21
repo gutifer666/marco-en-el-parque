@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Sombra grande de mini-jefe -->
+  <ellipse cx="64" cy="112" rx="53" ry="12" fill="#141824" opacity="0.3"/>
+
+  <!-- Cola dramática erizada -->
+  <path d="M27 72 L5 52 L16 74 L7 88 L32 92 Z" fill="#1f2330" stroke="#0d0f14" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Ala trasera levantada (silueta más grande e imponente) -->
+  <path d="M25 65 C22 38 45 27 65 40 C72 45 75 56 71 66 L32 72 Z" fill="#2c3144" stroke="#0d0f14" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M34 49 Q48 41 61 48" fill="none" stroke="#535d80" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Cuerpo grande y cuello arqueado del cisne negro -->
+  <g stroke="#0d0f14" stroke-width="4.2" stroke-linejoin="round">
+    <path d="M17 82 C17 57 44 49 72 54 C77 55 81 51 79 40 C77 25 81 12 96 12 C108 12 115 21 112 31 C110 37 104 39 98 39 C93 39 94 46 98 55 C104 68 106 85 95 98 C82 110 38 111 23 99 C18 94 17 88 17 82 Z" fill="#232736"/>
+    <!-- Brillo violáceo/azulado en el plumaje oscuro -->
+    <path d="M84 22 C83 32 86 43 92 52" fill="none" stroke="#4f597a" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M30 98 C50 106 79 104 91 93" fill="none" stroke="#131620" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Plumas rizadas en el ala principal -->
+  <g stroke="#0d0f14" stroke-width="3.8" stroke-linejoin="round">
+    <path d="M25 76 C33 56 64 54 81 66 C87 71 86 84 74 90 C58 97 34 95 24 84 Z" fill="#32384d"/>
+    <!-- Curvas de plumas rizadas características del cisne negro -->
+    <path d="M35 72 Q46 63 58 70 Q69 65 76 74" fill="none" stroke="#5e698f" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M33 83 Q48 77 62 84 Q70 81 74 84" fill="none" stroke="#191c29" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Pequeña coronita dorada traviesa (señal visual clara de mini-jefe para 4 años) -->
+  <path d="M86 15 L88 5 L94 11 L99 4 L103 11 L108 7 L107 16 Z" fill="#ffd43b" stroke="#0d0f14" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Pico rojo carmesí con banda blanca clásica del cisne negro -->
+  <g stroke="#0d0f14" stroke-width="3.4" stroke-linejoin="round">
+    <path d="M107 22 L125 29 L107 35 Z" fill="#e63946"/>
+    <!-- Banda blanca cerca de la punta -->
+    <path d="M117 26 L117 32" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Ojo amarillo brillante y ceja traviesa -->
+  <circle cx="99" cy="24" r="5" fill="#ffd43b" stroke="#0d0f14" stroke-width="2.4"/>
+  <circle cx="100.5" cy="24" r="2.3" fill="#0d0f14"/>
+  <circle cx="101.4" cy="23" r="0.9" fill="#ffffff"/>
+  <!-- Ceja inclinada de travesura -->
+  <path d="M92 18.5 L105 21.5" stroke="#0d0f14" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M92 18.5 L105 21.5" stroke="#6c78a3" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

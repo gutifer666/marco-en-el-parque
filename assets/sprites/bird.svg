@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Sombra -->
+  <ellipse cx="64" cy="107" rx="31" ry="9" fill="#183015" opacity="0.22"/>
+
+  <!-- Patitas -->
+  <g stroke="#1e1b18" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 90 L55 103 M49 104 L61 104" stroke="#f28c18" stroke-width="5"/>
+    <path d="M72 90 L73 103 M67 104 L79 104" stroke="#f28c18" stroke-width="5"/>
+    <path d="M56 90 L55 103 M49 104 L61 104" stroke="#1e1b18" stroke-width="2"/>
+    <path d="M72 90 L73 103 M67 104 L79 104" stroke="#1e1b18" stroke-width="2"/>
+  </g>
+
+  <!-- Cola alegre azul turquesa -->
+  <path d="M36 69 L12 53 L19 72 L13 83 L39 81 Z" fill="#1ea8e0" stroke="#1e1b18" stroke-width="3.8" stroke-linejoin="round"/>
+
+  <!-- Cresta simpática roja/coral -->
+  <path d="M62 28 C58 16 69 14 72 24 C76 14 87 18 82 29 Z" fill="#ff4d5a" stroke="#1e1b18" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Cuerpo regordete amarillo sol y pecho coral -->
+  <g stroke="#1e1b18" stroke-width="4" stroke-linejoin="round">
+    <path d="M32 68 C31 44 50 26 74 27 C94 28 106 43 105 63 C104 83 88 95 65 95 C44 95 33 84 32 68 Z" fill="#ffd43b"/>
+    <!-- Pecho rojo-coral vivo -->
+    <path d="M73 56 C89 55 101 64 98 78 C93 88 80 93 66 93 C70 79 71 67 73 56 Z" fill="#ff5e5b" stroke="none"/>
+    <!-- Brillo superior -->
+    <path d="M54 35 Q69 30 82 34" fill="none" stroke="#fff3a8" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Ala azul cielo con plumas destacadas -->
+  <g stroke="#1e1b18" stroke-width="3.8" stroke-linejoin="round">
+    <path d="M37 64 C44 52 67 52 76 62 C80 67 78 78 68 82 C55 86 40 81 36 72 C35 69 35 66 37 64 Z" fill="#23b5e8"/>
+    <path d="M47 64 Q58 64 67 70" fill="none" stroke="#85e3ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M44 73 Q55 73 64 77" fill="none" stroke="#127da8" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Pico triangular naranja vivo -->
+  <path d="M101 46 L119 52 L101 59 Z" fill="#ff8c1a" stroke="#1e1b18" stroke-width="3.6" stroke-linejoin="round"/>
+
+  <!-- Ojo tierno y mejilla -->
+  <circle cx="88" cy="46" r="6.8" fill="#ffffff" stroke="#1e1b18" stroke-width="3"/>
+  <circle cx="90" cy="46" r="3.8" fill="#1e1b18"/>
+  <circle cx="91.4" cy="44.4" r="1.5" fill="#ffffff"/>
+  <ellipse cx="86" cy="57" rx="4.5" ry="2.8" fill="#ff758f" opacity="0.8"/>
+</svg>

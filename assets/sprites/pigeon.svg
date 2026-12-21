@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Sombra -->
+  <ellipse cx="64" cy="108" rx="36" ry="10" fill="#183015" opacity="0.22"/>
+
+  <!-- Patitas naranjas -->
+  <g stroke="#1e1b18" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M55 92 L53 105 M53 105 L46 107 M53 105 L56 109 M53 105 L61 106" stroke="#e86f2c" stroke-width="6"/>
+    <path d="M72 93 L72 106 M72 106 L65 108 M72 106 L74 110 M72 106 L81 107" stroke="#e86f2c" stroke-width="6"/>
+    <path d="M55 92 L53 105 M53 105 L46 107 M53 105 L56 109 M53 105 L61 106" stroke="#1e1b18" stroke-width="2"/>
+    <path d="M72 93 L72 106 M72 106 L65 108 M72 106 L74 110 M72 106 L81 107" stroke="#1e1b18" stroke-width="2"/>
+  </g>
+
+  <!-- Cola oscura -->
+  <path d="M36 74 L14 66 L19 82 L13 89 L38 87 Z" fill="#465466" stroke="#1e1b18" stroke-width="3.8" stroke-linejoin="round"/>
+
+  <!-- Cuerpo rechoncho azul-gris -->
+  <g stroke="#1e1b18" stroke-width="4" stroke-linejoin="round">
+    <path d="M29 73 C29 53 47 45 64 47 C67 32 74 22 86 22 C98 22 105 31 104 42 C103 48 99 52 96 56 C103 65 102 82 91 91 C79 99 51 99 38 90 C31 85 29 80 29 73 Z" fill="#7c96b3"/>
+    <!-- Pecho inflado más claro -->
+    <path d="M76 55 C94 59 101 75 90 88 C81 94 69 94 62 91 C72 82 77 69 76 55 Z" fill="#a2b9d1" stroke="none"/>
+    <!-- Banda iridiscente verde/morada del cuello -->
+    <path d="M67 45 C75 49 88 50 97 46 C96 52 94 56 91 59 C81 61 71 58 64 53 Z" fill="#32b89a" stroke="none"/>
+    <path d="M66 51 C75 55 86 56 94 53 C93 57 90 59 87 61 C78 62 70 59 64 55 Z" fill="#9a64c7" stroke="none"/>
+    <!-- Contorno limpio del cuello -->
+    <path d="M65 46 C74 50 88 50 98 46" fill="none" stroke="#1e1b18" stroke-width="2.2" opacity="0.45"/>
+  </g>
+
+  <!-- Ala rechoncha con dos franjas negras clásicas de paloma -->
+  <g stroke="#1e1b18" stroke-width="3.8" stroke-linejoin="round">
+    <path d="M35 66 C44 55 69 57 78 68 C82 74 79 84 69 87 C56 90 39 84 34 75 C32 72 33 69 35 66 Z" fill="#657e9b"/>
+    <path d="M44 63 C50 69 55 76 58 86" fill="none" stroke="#2c3745" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M55 61 C61 67 66 74 68 85" fill="none" stroke="#2c3745" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Pico gracioso y cera blanca -->
+  <g stroke="#1e1b18" stroke-width="3.2" stroke-linejoin="round">
+    <path d="M101 35 L118 40 L101 46 Z" fill="#ff9f2e"/>
+    <ellipse cx="102" cy="37.5" rx="4.5" ry="3.2" fill="#f5f8fc"/>
+  </g>
+
+  <!-- Ojo grande y expresivo de paloma -->
+  <circle cx="91" cy="34" r="7" fill="#ffbf36" stroke="#1e1b18" stroke-width="3"/>
+  <circle cx="92.5" cy="34" r="3.6" fill="#1e1b18"/>
+  <circle cx="93.8" cy="32.4" r="1.4" fill="#ffffff"/>
+</svg>

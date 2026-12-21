@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Sombra -->
+  <ellipse cx="64" cy="102" rx="40" ry="11" fill="#183015" opacity="0.22"/>
+
+  <!-- Cola rosada rizada -->
+  <path d="M31 82 C13 84 10 66 20 57 C27 51 23 41 15 43" fill="none" stroke="#1e1b18" stroke-width="9" stroke-linecap="round"/>
+  <path d="M31 82 C13 84 10 66 20 57 C27 51 23 41 15 43" fill="none" stroke="#f59eb2" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Patitas rosas -->
+  <g stroke="#1e1b18" stroke-width="3.2" stroke-linejoin="round" fill="#f5a3b7">
+    <ellipse cx="44" cy="96" rx="10" ry="5.5"/>
+    <ellipse cx="77" cy="96" rx="10" ry="5.5"/>
+  </g>
+
+  <!-- Cuerpo redondeado gris -->
+  <g stroke="#1e1b18" stroke-width="4" stroke-linejoin="round">
+    <path d="M28 74 C28 50 47 38 71 42 C92 45 108 61 108 77 C108 91 92 97 68 97 C42 97 28 90 28 74 Z" fill="#9ea8b4"/>
+    <!-- Barriguita clara -->
+    <path d="M48 93 C63 95 82 94 94 87 C84 82 65 81 48 86 Z" fill="#cfd6df" stroke="none"/>
+    <!-- Brillo suave en el lomo -->
+    <path d="M44 51 Q60 44 76 48" fill="none" stroke="#c8d0da" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Oreja trasera -->
+  <g stroke="#1e1b18" stroke-width="3.8">
+    <circle cx="83" cy="39" r="14" fill="#8e98a6"/>
+    <circle cx="84" cy="40" r="8.5" fill="#f7a8bc" stroke="none"/>
+  </g>
+
+  <!-- Oreja delantera grande y redonda -->
+  <g stroke="#1e1b18" stroke-width="3.8">
+    <circle cx="66" cy="41" r="16.5" fill="#9ea8b4"/>
+    <circle cx="67" cy="42" r="10.5" fill="#f7a8bc" stroke="none"/>
+  </g>
+
+  <!-- Cara simpática -->
+  <!-- Ojos brillantes -->
+  <circle cx="87" cy="64" r="5" fill="#1e1b18"/>
+  <circle cx="88.5" cy="62.2" r="1.9" fill="#ffffff"/>
+  <circle cx="99" cy="64.5" r="4.2" fill="#1e1b18"/>
+  <circle cx="100.2" cy="62.8" r="1.6" fill="#ffffff"/>
+
+  <!-- Mejilla sonrosada -->
+  <ellipse cx="83" cy="74" rx="5" ry="3.2" fill="#f59eb2" opacity="0.75"/>
+
+  <!-- Sonrisa -->
+  <path d="M90 79 Q96 84 102 79" fill="none" stroke="#1e1b18" stroke-width="2.8" stroke-linecap="round"/>
+
+  <!-- Naricita rosa -->
+  <ellipse cx="109" cy="72" rx="6.5" ry="5.2" fill="#ff6b93" stroke="#1e1b18" stroke-width="3.2"/>
+  <circle cx="107.5" cy="70.2" r="1.6" fill="#ffd1de"/>
+
+  <!-- Bigotes -->
+  <g stroke="#1e1b18" stroke-width="2.4" stroke-linecap="round">
+    <path d="M99 76 L116 74"/>
+    <path d="M99 79 L115 82"/>
+    <path d="M96 81 L110 88"/>
+  </g>
+</svg>

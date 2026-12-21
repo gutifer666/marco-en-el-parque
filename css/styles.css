@@ -1,0 +1,504 @@
+/* Marco en el Parque - Estilos infantiles ligeros (sin blur ni sombras pesadas) */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background-color: #24592c;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  touch-action: none;
+  overscroll-behavior: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#game-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: none;
+  overscroll-behavior: none;
+}
+
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+#ui-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* --- HUD Superior --- */
+.hud-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: max(10px, env(safe-area-inset-top)) 14px 8px;
+  flex-wrap: wrap;
+}
+
+.hud-energy {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fffdf5;
+  border: 3px solid #1e1b18;
+  border-radius: 18px;
+  padding: 6px 12px 6px 8px;
+  box-shadow: 0 3px 0 #1e1b18;
+  min-width: 225px;
+}
+
+.hud-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.hud-energy.is-low .hud-icon {
+  animation: pulse-icon 0.65s ease-in-out infinite;
+}
+
+.energy-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.energy-label {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #1e1b18;
+  line-height: 1;
+}
+
+.energy-track {
+  width: 165px;
+  max-width: 34vw;
+  height: 17px;
+  background: #e9ecef;
+  border: 2.5px solid #1e1b18;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.energy-fill {
+  width: 100%;
+  height: 100%;
+  background: #40c057;
+  transition: width 0.12s linear, background-color 0.2s ease;
+}
+
+.hud-center,
+.hud-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hud-pill {
+  background: #fffdf5;
+  border: 3px solid #1e1b18;
+  border-radius: 999px;
+  padding: 7px 15px;
+  font-weight: 900;
+  font-size: 1rem;
+  color: #1e1b18;
+  box-shadow: 0 3px 0 #1e1b18;
+}
+
+.hud-keys {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+}
+
+.key-badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2.5px solid #1e1b18;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+}
+
+.key-badge--yellow {
+  background: #ffd43b;
+}
+
+.key-badge--red {
+  background: #ff5964;
+}
+
+.key-badge--blue {
+  background: #339af0;
+}
+
+.hud-mini-icon {
+  width: 28px;
+  height: 28px;
+}
+
+.hud-btn {
+  pointer-events: auto;
+  cursor: pointer;
+  border: 3px solid #1e1b18;
+  border-radius: 16px;
+  background: #fffdf5;
+  color: #1e1b18;
+  font-weight: 900;
+  font-size: 0.96rem;
+  padding: 8px 14px;
+  box-shadow: 0 3px 0 #1e1b18;
+}
+
+.hud-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #1e1b18;
+}
+
+.hud-btn-square {
+  padding: 6px 12px;
+  font-size: 1.05rem;
+}
+
+.hud-bell-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 13px 5px 8px;
+  background: #e9ecef;
+}
+
+.hud-bell-btn.has-charges {
+  background: #d0bfff;
+}
+
+.hud-btn-auto.is-on {
+  background: #ffd43b;
+}
+
+.hud-btn-auto:not(.is-on) {
+  background: #e9ecef;
+}
+
+/* --- Aviso de merienda (< 30%) --- */
+.hungry-banner {
+  align-self: center;
+  margin-top: 6px;
+  background: #ff6b6b;
+  color: #ffffff;
+  border: 3px solid #1e1b18;
+  border-radius: 999px;
+  padding: 8px 20px;
+  font-size: 1.08rem;
+  font-weight: 900;
+  box-shadow: 0 4px 0 #1e1b18;
+  animation: pulse-icon 0.9s ease-in-out infinite;
+}
+
+/* --- Botón flotante gigante del Timbre Mágico (trackpad / ratón) --- */
+.floating-bell-btn {
+  pointer-events: auto;
+  cursor: pointer;
+  position: absolute;
+  right: max(22px, env(safe-area-inset-right));
+  bottom: max(22px, env(safe-area-inset-bottom));
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 4px solid #1e1b18;
+  background: #d0bfff;
+  box-shadow: 0 5px 0 #1e1b18;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  animation: pulse-icon 1.5s ease-in-out infinite;
+}
+
+.floating-bell-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #1e1b18;
+}
+
+.floating-bell-icon {
+  width: 50px;
+  height: 50px;
+  pointer-events: none;
+}
+
+.floating-bell-text {
+  font-size: 0.72rem;
+  font-weight: 900;
+  color: #1e1b18;
+  letter-spacing: 0.5px;
+}
+
+.floating-bell-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #ffd43b;
+  border: 3px solid #1e1b18;
+  color: #1e1b18;
+  font-size: 0.95rem;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- Modales amables (Portada, Carga, Mini Siesta, Pausa, Victoria) --- */
+.modal-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(24, 52, 24, 0.64);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  pointer-events: auto;
+}
+
+.title-overlay {
+  background: rgba(34, 88, 38, 0.78);
+}
+
+.modal-card {
+  position: relative;
+  width: min(460px, 94vw);
+  background: #fffbeb;
+  border: 4px solid #1e1b18;
+  border-radius: 28px;
+  padding: 26px 24px 28px;
+  text-align: center;
+  box-shadow: 0 8px 0 #1e1b18;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.modal-title {
+  width: min(540px, 94vw);
+  background: #fffdf0;
+}
+
+.title-showcase {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.title-hero {
+  width: 126px;
+  height: 126px;
+}
+
+.title-side-icon {
+  width: 72px;
+  height: 72px;
+}
+
+.game-title {
+  font-size: clamp(1.75rem, 4.5vw, 2.45rem);
+  font-weight: 900;
+  color: #1f7a38;
+  letter-spacing: 0.5px;
+  line-height: 1.1;
+  -webkit-text-stroke: 1.5px #1e1b18;
+}
+
+.title-subtitle {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #344434;
+  max-width: 380px;
+}
+
+.controls-hints {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.controls-hints span {
+  background: #e8f7df;
+  border: 2px solid #1e1b18;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #1e1b18;
+}
+
+.modal-nap {
+  background: #eef6ff;
+}
+
+.modal-win {
+  background: #fff9db;
+}
+
+.nap-zzz {
+  font-size: 1.7rem;
+  font-weight: 900;
+  color: #3b5bdb;
+  letter-spacing: 2px;
+}
+
+.modal-hero {
+  width: 112px;
+  height: 112px;
+}
+
+.modal-card h2 {
+  font-size: 1.65rem;
+  font-weight: 900;
+  color: #1e1b18;
+  line-height: 1.2;
+}
+
+.modal-card p {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #3c483c;
+  line-height: 1.35;
+}
+
+.big-action-btn {
+  margin-top: 8px;
+  width: 100%;
+  max-width: 330px;
+  padding: 16px 24px;
+  font-size: 1.32rem;
+  font-weight: 900;
+  color: #1e1b18;
+  background: #51cf66;
+  border: 4px solid #1e1b18;
+  border-radius: 20px;
+  box-shadow: 0 5px 0 #1e1b18;
+  cursor: pointer;
+}
+
+.big-start-btn {
+  background: #ffd43b;
+  font-size: 1.55rem;
+  padding: 18px 28px;
+}
+
+.big-action-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #1e1b18;
+}
+
+.secondary-btn {
+  margin-top: 2px;
+  padding: 10px 18px;
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: #1e1b18;
+  background: #f1f3f5;
+  border: 3px solid #1e1b18;
+  border-radius: 14px;
+  box-shadow: 0 3px 0 #1e1b18;
+  cursor: pointer;
+}
+
+.secondary-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #1e1b18;
+}
+
+@keyframes pulse-icon {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+@media (max-width: 680px) {
+  .hud-energy {
+    min-width: 175px;
+    padding: 4px 10px 4px 6px;
+  }
+
+  .hud-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .energy-track {
+    width: 112px;
+    height: 13px;
+  }
+
+  .hud-pill,
+  .hud-btn {
+    font-size: 0.86rem;
+    padding: 6px 10px;
+  }
+
+  .title-hero {
+    width: 96px;
+    height: 96px;
+  }
+
+  .title-side-icon {
+    width: 54px;
+    height: 54px;
+  }
+
+  .floating-bell-btn {
+    width: 82px;
+    height: 82px;
+  }
+
+  .floating-bell-icon {
+    width: 40px;
+    height: 40px;
+  }
+}

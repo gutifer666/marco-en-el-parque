@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Sombra en el césped -->
+  <ellipse cx="64" cy="101" rx="54" ry="18" fill="#183015" opacity="0.24"/>
+
+  <!-- Montículo de tierra de la madriguera -->
+  <g stroke="#1e1b18" stroke-width="4" stroke-linejoin="round">
+    <path d="M12 94 C13 60 35 34 64 34 C93 34 115 60 116 94 C116 105 94 112 64 112 C34 112 12 105 12 94 Z" fill="#b8783e"/>
+    <!-- Relieve cálido superior -->
+    <path d="M26 70 C36 47 52 40 72 41 C91 42 104 57 107 74 C93 58 75 51 56 53 C42 54 32 61 26 70 Z" fill="#d49355" stroke="none"/>
+    <!-- Sombra base de tierra -->
+    <path d="M16 95 C29 106 99 106 112 95 C107 105 88 110 64 110 C40 110 21 105 16 95 Z" fill="#8f5829" stroke="none"/>
+  </g>
+
+  <!-- Entrada oscura de la madriguera -->
+  <g stroke="#1e1b18" stroke-width="4" stroke-linejoin="round">
+    <path d="M38 96 C38 66 50 54 64 54 C78 54 90 66 90 96 C80 101 48 101 38 96 Z" fill="#2a1b12"/>
+    <!-- Borde interior profundo -->
+    <path d="M46 95 C47 73 54 64 64 64 C74 64 81 73 82 95 Z" fill="#170e09" stroke="none"/>
+  </g>
+
+  <!-- Piedritas y terrones alrededor -->
+  <g stroke="#1e1b18" stroke-width="3" stroke-linejoin="round">
+    <ellipse cx="26" cy="99" rx="8" ry="5" fill="#9ca7b3"/>
+    <ellipse cx="101" cy="97" rx="9" ry="5.5" fill="#8c97a3"/>
+    <circle cx="90" cy="105" r="4.5" fill="#d49355"/>
+    <circle cx="38" cy="105" r="4" fill="#d49355"/>
+  </g>
+
+  <!-- Matitas de hierba y florecita encima -->
+  <g stroke="#1e1b18" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M28 50 L22 36 L34 45 L36 31 L43 44 Z" fill="#2da84f"/>
+    <path d="M87 46 L93 31 L97 44 L106 37 L101 51 Z" fill="#2da84f"/>
+    <!-- Florecita alegre -->
+    <circle cx="64" cy="34" r="5" fill="#ffd43b"/>
+    <circle cx="58" cy="31" r="4" fill="#ffffff" stroke-width="2.4"/>
+    <circle cx="70" cy="31" r="4" fill="#ffffff" stroke-width="2.4"/>
+    <circle cx="64" cy="27" r="4" fill="#ffffff" stroke-width="2.4"/>
+    <circle cx="64" cy="32" r="3.2" fill="#ff9f1c" stroke="none"/>
+  </g>
+</svg>

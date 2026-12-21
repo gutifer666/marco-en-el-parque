@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marco en el Parque — Vista previa de sprites</title>
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --sprite-size: 128px;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #1c281c;
+      min-height: 100vh;
+      padding: 24px 20px 48px;
+      background-color: #9be070;
+      background-image:
+        radial-gradient(circle at 20% 25%, rgba(255, 255, 255, 0.22) 0, rgba(255, 255, 255, 0) 42%),
+        repeating-linear-gradient(
+          45deg,
+          rgba(255, 255, 255, 0.06) 0,
+          rgba(255, 255, 255, 0.06) 18px,
+          rgba(40, 110, 35, 0.05) 18px,
+          rgba(40, 110, 35, 0.05) 36px
+        );
+    }
+
+    header {
+      max-width: 1120px;
+      margin: 0 auto 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 3px solid #1e1b18;
+      border-radius: 16px;
+      padding: 16px 20px;
+    }
+
+    header h1 {
+      font-size: 1.35rem;
+      line-height: 1.2;
+    }
+
+    header p {
+      font-size: 0.92rem;
+      color: #364a36;
+      margin-top: 4px;
+    }
+
+    .size-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .size-controls button {
+      border: 2px solid #1e1b18;
+      background: #fff;
+      color: #1e1b18;
+      border-radius: 10px;
+      padding: 6px 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .size-controls button[aria-pressed="true"] {
+      background: #ffd43b;
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    section h2 {
+      font-size: 1.05rem;
+      margin-bottom: 12px;
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.82);
+      border: 2.5px solid #1e1b18;
+      border-radius: 999px;
+      padding: 5px 14px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: rgba(169, 232, 124, 0.82);
+      border: 3px solid rgba(30, 27, 24, 0.35);
+      border-radius: 18px;
+      padding: 14px 12px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stage {
+      width: 144px;
+      height: 144px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 14px;
+      background: #8fd16a;
+      border: 2px dashed rgba(30, 27, 24, 0.18);
+    }
+
+    .stage img {
+      width: var(--sprite-size);
+      height: var(--sprite-size);
+      display: block;
+    }
+
+    .label {
+      text-align: center;
+    }
+
+    .label strong {
+      display: block;
+      font-size: 0.96rem;
+      color: #162216;
+    }
+
+    .label code {
+      display: inline-block;
+      margin-top: 3px;
+      font-size: 0.78rem;
+      background: rgba(255, 255, 255, 0.78);
+      padding: 2px 7px;
+      border-radius: 6px;
+      color: #1e1b18;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Marco en el Parque — Revisión visual de sprites SVG</h1>
+      <p>17 sprites vectoriales ligeros (<code>viewBox="0 0 128 128"</code>) sobre césped claro.</p>
+    </div>
+    <div class="size-controls" role="group" aria-label="Tamaño de visualización">
+      <span>Tamaño:</span>
+      <button type="button" data-size="64px" aria-pressed="false">64 px</button>
+      <button type="button" data-size="96px" aria-pressed="false">96 px</button>
+      <button type="button" data-size="128px" aria-pressed="true">128 px</button>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Protagonista y proyectil</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/marco_trike.svg" alt="Marco en triciclo"></div>
+          <div class="label"><strong>Marco en triciclo</strong><code>marco_trike.svg</code></div>
+        </article>
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/fruit_pouch.svg" alt="Bolsita de fruta"></div>
+          <div class="label"><strong>Bolsita de fruta</strong><code>fruit_pouch.svg</code></div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Animales del parque y mini-jefe</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/mouse.svg" alt="Ratón gris"></div>
+          <div class="label"><strong>Ratón</strong><code>mouse.svg</code></div>
+        </article>
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/pigeon.svg" alt="Paloma"></div>
+          <div class="label"><strong>Paloma</strong><code>pigeon.svg</code></div>
+        </article>
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/bird.svg" alt="Pajarito colorido"></div>
+          <div class="label"><strong>Pajarito</strong><code>bird.svg</code></div>
+        </article>
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/turtle.svg" alt="Tortuga verde"></div>
+          <div class="label"><strong>Tortuga</strong><code>turtle.svg</code></div>
+        </article>
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/white_swan.svg" alt="Cisne blanco"></div>
+          <div class="label"><strong>Cisne blanco</strong><code>white_swan.svg</code></div>
+        </article>
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/black_swan.svg" alt="Cisne negro mini-jefe"></div>
+          <div class="label"><strong>Cisne negro (mini-jefe)</strong><code>black_swan.svg</code></div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Nidos y generadores del parque</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/spawner_burrow.svg" alt="Madriguera"></div>
+          <div class="label"><strong>Madriguera</strong><code>spawner_burrow.svg</code></div>
+        </article>
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/spawner_tree.svg" alt="Árbol nido"></div>
+          <div class="label"><strong>Árbol</strong><code>spawner_tree.svg</code></div>
+        </article>
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/spawner_rock.svg" alt="Roca cueva"></div>
+          <div class="label"><strong>Roca</strong><code>spawner_rock.svg</code></div>
+        </article>
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/spawner_pond.svg" alt="Estanque"></div>
+          <div class="label"><strong>Estanque</strong><code>spawner_pond.svg</code></div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Comida, objetos y salida</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/food_apple.svg" alt="Manzana"></div>
+          <div class="label"><strong>Manzana</strong><code>food_apple.svg</code></div>
+        </article>
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/food_cookie.svg" alt="Galleta"></div>
+          <div class="label"><strong>Galleta</strong><code>food_cookie.svg</code></div>
+        </article>
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/magic_juice.svg" alt="Zumo mágico"></div>
+          <div class="label"><strong>Zumo mágico</strong><code>magic_juice.svg</code></div>
+        </article>
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/key_toy.svg" alt="Llave de juguete"></div>
+          <div class="label"><strong>Llave de juguete</strong><code>key_toy.svg</code></div>
+        </article>
+        <article class="card">
+          <div class="stage"><img src="./assets/sprites/exit_slide.svg" alt="Tobogán de salida"></div>
+          <div class="label"><strong>Tobogán de salida</strong><code>exit_slide.svg</code></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const buttons = document.querySelectorAll('.size-controls button');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.documentElement.style.setProperty('--sprite-size', btn.dataset.size);
+        buttons.forEach((other) => other.setAttribute('aria-pressed', String(other === btn)));
+      });
+    });
+  </script>
+</body>
+</html>

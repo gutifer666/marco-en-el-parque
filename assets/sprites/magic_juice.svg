@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Aura mágica suave detrás -->
+  <circle cx="64" cy="72" r="44" fill="#ffe066" opacity="0.28"/>
+
+  <!-- Sombra -->
+  <ellipse cx="64" cy="112" rx="30" ry="8" fill="#183015" opacity="0.22"/>
+
+  <!-- Pajita divertida a rayas -->
+  <g stroke="#1e1b18" stroke-width="3.2" stroke-linejoin="round">
+    <path d="M69 27 L77 12 L93 15" fill="none" stroke="#1e1b18" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M69 27 L77 12 L93 15" fill="none" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M72 21 L76 14 M82 13 L88 14" fill="none" stroke="#ff4d6d" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Tapón mágico azul cielo -->
+  <rect x="47" y="24" width="34" height="14" rx="5" fill="#2bb3ff" stroke="#1e1b18" stroke-width="3.8"/>
+  <path d="M52 29 L76 29" stroke="#9be4ff" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Botellita redondeada de cristal -->
+  <g stroke="#1e1b18" stroke-width="4" stroke-linejoin="round">
+    <path d="M51 38 L77 38 L77 48 C93 55 100 71 97 88 C94 102 82 110 64 110 C46 110 34 102 31 88 C28 71 35 55 51 48 Z" fill="#e6f7ff"/>
+  </g>
+
+  <!-- Zumo mágico brillante (baya violeta + remolino naranja dorado) -->
+  <g>
+    <path d="M35 76 C45 71 58 80 68 74 C78 68 87 72 93 77 C93 95 83 106 64 106 C45 106 35 95 35 76 Z" fill="#b833ff"/>
+    <path d="M36 86 C48 80 61 90 73 84 C82 79 88 82 92 86 C89 99 79 106 64 106 C49 106 39 99 36 86 Z" fill="#ff54a4"/>
+    <path d="M43 97 C54 91 66 98 85 95 C79 103 72 106 64 106 C54 106 47 103 43 97 Z" fill="#ffbe2e"/>
+    <!-- Burbujas mágicas dentro -->
+    <circle cx="52" cy="88" r="4" fill="#fff3b0" opacity="0.9"/>
+    <circle cx="72" cy="91" r="3" fill="#ffffff" opacity="0.85"/>
+    <circle cx="62" cy="79" r="2.5" fill="#ffe066"/>
+  </g>
+
+  <!-- Contorno limpio del cristal y brillo -->
+  <path d="M51 38 L77 38 L77 48 C93 55 100 71 97 88 C94 102 82 110 64 110 C46 110 34 102 31 88 C28 71 35 55 51 48 Z" fill="none" stroke="#1e1b18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M41 64 C37 73 37 83 41 91" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Estrellitas mágicas alrededor -->
+  <g fill="#ffd43b" stroke="#1e1b18" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M23 48 L26 54 L32 56 L26 58 L23 64 L20 58 L14 56 L20 54 Z"/>
+    <path d="M106 43 L108.5 48 L114 50 L108.5 52 L106 57 L103.5 52 L98 50 L103.5 48 Z"/>
+    <path d="M104 82 L106 86 L110 87.5 L106 89 L104 93 L102 89 L98 87.5 L102 86 Z"/>
+  </g>
+</svg>

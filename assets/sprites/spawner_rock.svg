@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Sombra -->
+  <ellipse cx="64" cy="104" rx="52" ry="15" fill="#183015" opacity="0.25"/>
+
+  <!-- Roca trasera izquierda -->
+  <path d="M16 92 C12 72 22 50 40 44 C56 39 70 50 72 70 L66 96 L22 98 Z" fill="#7c8b99" stroke="#1e1b18" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Roca principal grande -->
+  <g stroke="#1e1b18" stroke-width="4" stroke-linejoin="round">
+    <path d="M27 97 C26 67 43 32 71 28 C96 25 114 52 115 86 C115 99 101 107 72 108 C44 109 27 104 27 97 Z" fill="#92a0ad"/>
+    <!-- Facetas claras y sombreadas -->
+    <path d="M44 50 C52 36 67 31 82 34 C94 37 103 48 106 62 C92 50 77 45 62 48 C54 49 48 51 44 50 Z" fill="#b4c0cc" stroke="none"/>
+    <path d="M88 60 C102 64 111 75 112 91 C107 101 94 105 76 106 C86 96 90 79 88 60 Z" fill="#6d7b88" stroke="none"/>
+  </g>
+
+  <!-- Grieta / cuevita oscura del generador -->
+  <g stroke="#1e1b18" stroke-width="3.8" stroke-linejoin="round">
+    <path d="M47 103 C47 77 56 64 70 64 C84 64 92 77 92 103 C81 106 58 106 47 103 Z" fill="#1f252e"/>
+    <path d="M55 102 C56 83 62 74 70 74 C78 74 84 83 85 102 Z" fill="#10141a" stroke="none"/>
+  </g>
+
+  <!-- Parches de musgo verde vivo -->
+  <g stroke="#1e1b18" stroke-width="3.2" stroke-linejoin="round">
+    <path d="M46 41 C54 29 73 25 87 33 C82 40 73 43 65 41 C59 46 50 45 46 41 Z" fill="#3cc456"/>
+    <path d="M20 69 C23 61 33 58 40 64 C37 70 28 73 20 69 Z" fill="#3cc456"/>
+  </g>
+
+  <!-- Piedritas delanteras -->
+  <g stroke="#1e1b18" stroke-width="3.2" stroke-linejoin="round">
+    <ellipse cx="26" cy="99" rx="12" ry="7.5" fill="#a7b4c0"/>
+    <ellipse cx="105" cy="99" rx="10" ry="6.5" fill="#7c8b99"/>
+  </g>
+</svg>

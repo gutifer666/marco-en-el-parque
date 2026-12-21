@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+  >
+  <meta name="theme-color" content="#2d5a27">
+  <title>Marco en el Parque</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <main id="game-container">
+    <canvas id="game-canvas" aria-label="Marco en el Parque"></canvas>
+
+    <div id="ui-overlay" aria-live="polite">
+      <!-- Barra superior infantil y visual -->
+      <header class="hud-bar hidden" id="hud-bar">
+        <div class="hud-energy" id="hud-energy">
+          <img
+            src="./assets/sprites/food_apple.svg"
+            alt="Energía de Merienda"
+            class="hud-icon"
+            id="energy-icon"
+          >
+          <div class="energy-wrap">
+            <span class="energy-label">Energía de Merienda</span>
+            <div class="energy-track">
+              <div class="energy-fill" id="energy-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hud-center">
+          <span class="hud-pill" id="level-label">Nivel 1</span>
+          <button
+            type="button"
+            class="hud-btn hud-btn-square"
+            id="btn-pause"
+            aria-label="Pausa"
+            title="Pausa"
+          >
+            ⏸
+          </button>
+          <button
+            type="button"
+            class="hud-btn hud-btn-square"
+            id="btn-sound"
+            aria-label="Sonido activado"
+            aria-pressed="false"
+            title="Activar o silenciar sonido"
+          >
+            🔊
+          </button>
+        </div>
+
+        <div class="hud-right">
+          <!-- Iconos grandes de llaves recogidas -->
+          <div class="hud-pill hud-keys hidden" id="hud-keys" aria-label="Llaves"></div>
+
+          <!-- Cargas de Timbre Mágico clicable -->
+          <button
+            type="button"
+            class="hud-btn hud-bell-btn"
+            id="btn-bell-hud"
+            title="Activar Timbre Mágico (Enter / Shift / E)"
+          >
+            <img src="./assets/sprites/magic_juice.svg" alt="Timbre Mágico" class="hud-mini-icon">
+            <span id="bell-count">0</span>
+          </button>
+
+          <button
+            type="button"
+            class="hud-btn hud-btn-auto is-on"
+            id="btn-autofire"
+            aria-pressed="true"
+          >
+            Auto: SÍ
+          </button>
+        </div>
+      </header>
+
+      <!-- Aviso estilo Gauntlet al bajar del 30% -->
+      <div class="hungry-banner hidden" id="hungry-banner">
+        ¡Marco necesita merienda!
+      </div>
+
+      <!-- Botón flotante grande del Timbre Mágico para trackpad / ratón -->
+      <button
+        type="button"
+        class="floating-bell-btn hidden"
+        id="btn-bell-floating"
+        aria-label="Tocar el Timbre Mágico"
+      >
+        <img src="./assets/sprites/magic_juice.svg" alt="" class="floating-bell-icon">
+        <span class="floating-bell-text">TIMBRE</span>
+        <span class="floating-bell-badge" id="floating-bell-count">0</span>
+      </button>
+
+      <!-- Pantalla de carga breve mientras se cachean los SVG -->
+      <section class="modal-overlay" id="loading-overlay">
+        <div class="modal-card">
+          <img src="./assets/sprites/marco_trike.svg" alt="Marco" class="modal-hero">
+          <h2>Preparando el parque...</h2>
+        </div>
+      </section>
+
+      <!-- Pantalla de Inicio: MARCO EN EL PARQUE -->
+      <section class="modal-overlay title-overlay hidden" id="title-overlay">
+        <div class="modal-card modal-title">
+          <div class="title-showcase">
+            <img src="./assets/sprites/fruit_pouch.svg" alt="" class="title-side-icon">
+            <img src="./assets/sprites/marco_trike.svg" alt="Marco en triciclo" class="title-hero">
+            <img src="./assets/sprites/exit_slide.svg" alt="" class="title-side-icon">
+          </div>
+          <h1 class="game-title">MARCO EN EL PARQUE</h1>
+          <p class="title-subtitle">
+            ¡Da bolsitas de fruta a los animales y llega al tobogán brillante!
+          </p>
+          <button type="button" class="big-action-btn big-start-btn" id="btn-start-game">
+            ¡A JUGAR!
+          </button>
+          <div class="controls-hints">
+            <span>⌨️ Flechas / WASD</span>
+            <span>👆 Pantalla táctil</span>
+            <span>🖱️ Clic y mantener</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pantalla amable de Mini Siesta (sin Game Over) -->
+      <section class="modal-overlay hidden" id="nap-overlay">
+        <div class="modal-card modal-nap">
+          <div class="nap-zzz">Zzz...</div>
+          <img src="./assets/sprites/marco_trike.svg" alt="Marco descansando" class="modal-hero">
+          <h2>¡Hora de una mini siesta!</h2>
+          <p>Marco descansa un ratito para recuperar toda su energía.</p>
+          <button type="button" class="big-action-btn" id="btn-wake-up">
+            SEGUIR JUGANDO
+          </button>
+        </div>
+      </section>
+
+      <!-- Pantalla de Pausa -->
+      <section class="modal-overlay hidden" id="pause-overlay">
+        <div class="modal-card">
+          <h2>Pausa</h2>
+          <p id="pause-level-name">El parque te espera cuando quieras volver.</p>
+          <button type="button" class="big-action-btn" id="btn-resume">
+            SEGUIR JUGANDO
+          </button>
+          <button type="button" class="secondary-btn" id="btn-restart-from-pause">
+            EMPEZAR DESDE NIVEL 1
+          </button>
+        </div>
+      </section>
+
+      <!-- Pantalla festiva al llegar al Tobogán / Campeón del Parque -->
+      <section class="modal-overlay hidden" id="win-overlay">
+        <div class="modal-card modal-win">
+          <img src="./assets/sprites/exit_slide.svg" alt="Tobogán" class="modal-hero">
+          <h2 id="win-title">¡Yuju! ¡Llegaste al tobogán!</h2>
+          <p id="win-summary">¡Nivel 1 completado!</p>
+          <button type="button" class="big-action-btn" id="btn-next-level">
+            SIGUIENTE PARQUE
+          </button>
+          <button type="button" class="secondary-btn hidden" id="btn-play-again-lvl1">
+            VOLVER AL NIVEL 1
+          </button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

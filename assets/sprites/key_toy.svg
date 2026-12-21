@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Sombra -->
+  <ellipse cx="64" cy="108" rx="40" ry="9" fill="#183015" opacity="0.22"/>
+
+  <g transform="rotate(-24 64 64)">
+    <!-- Cuerpo completo de la llave de juguete dorada -->
+    <g stroke="#1e1b18" stroke-width="4.2" stroke-linejoin="round">
+      <!-- Cabeza redonda grande tipo juguete -->
+      <circle cx="36" cy="64" r="24" fill="#ffd43b"/>
+      <!-- Relieve dorado en la cabeza -->
+      <path d="M20 54 A20 20 0 0 1 52 54" fill="none" stroke="#fff2a6" stroke-width="4" stroke-linecap="round"/>
+      <!-- Agujero interior de la llave -->
+      <circle cx="36" cy="64" r="10" fill="#ff9f1c" stroke="#1e1b18" stroke-width="3.6"/>
+      <circle cx="36" cy="64" r="6" fill="#ffffff" stroke="none" opacity="0.5"/>
+
+      <!-- Barra y dientes gruesos de la llave -->
+      <path d="M57 57 L106 57 C112 57 115 60 115 64 C115 68 112 71 106 71 L101 71 L101 84 C101 88 97 90 93 90 C89 90 86 88 86 84 L86 71 L80 71 L80 81 C80 85 76 87 72 87 C68 87 65 85 65 81 L65 71 L57 71 Z" fill="#ffd43b"/>
+
+      <!-- Sombra cálida inferior en barra -->
+      <path d="M59 68 L108 68" stroke="#e09a00" stroke-width="3" stroke-linecap="round"/>
+      <!-- Brillo superior en barra -->
+      <path d="M62 61 L105 61" stroke="#fff5b8" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Destellos brillantes para que destaque al instante -->
+  <g fill="#ffffff" stroke="#1e1b18" stroke-width="2" stroke-linejoin="round">
+    <path d="M96 27 L98.5 32.5 L104 35 L98.5 37.5 L96 43 L93.5 37.5 L88 35 L93.5 32.5 Z"/>
+    <path d="M27 28 L29 32 L33 34 L29 36 L27 40 L25 36 L21 34 L25 32 Z"/>
+  </g>
+</svg>

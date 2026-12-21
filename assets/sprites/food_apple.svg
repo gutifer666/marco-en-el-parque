@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Sombra -->
+  <ellipse cx="64" cy="110" rx="32" ry="8.5" fill="#183015" opacity="0.22"/>
+
+  <!-- Rabito marrón -->
+  <path d="M64 41 C63 29 67 20 73 16" fill="none" stroke="#1e1b18" stroke-width="9" stroke-linecap="round"/>
+  <path d="M64 41 C63 29 67 20 73 16" fill="none" stroke="#7d4a24" stroke-width="4.2" stroke-linecap="round"/>
+
+  <!-- Hoja verde brillante -->
+  <g stroke="#1e1b18" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M68 33 C74 18 93 15 100 25 C93 38 77 41 68 33 Z" fill="#2ecc71"/>
+    <path d="M72 32 Q84 28 94 25" fill="none" stroke="#1b8a4b" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Cuerpo rojo brillante de la manzana -->
+  <g stroke="#1e1b18" stroke-width="4.2" stroke-linejoin="round">
+    <path d="M64 41 C52 32 30 38 25 59 C20 82 34 107 52 108 C58 108 61 105 64 104 C67 105 70 108 76 108 C94 107 108 82 103 59 C98 38 76 32 64 41 Z" fill="#f03232"/>
+    <!-- Sombra roja intensa en la parte derecha/inferior -->
+    <path d="M97 57 C101 79 90 102 74 104 C70 104 68 102 65 101 C80 99 92 80 91 58 C91 51 88 45 84 42 C91 44 95 49 97 57 Z" fill="#c91c1c" stroke="none"/>
+    <!-- Hoyuelo superior -->
+    <path d="M55 42 Q64 48 73 42" fill="none" stroke="#9e1414" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Brillos cartoon -->
+  <ellipse cx="43" cy="60" rx="6.5" ry="13" transform="rotate(-18 43 60)" fill="#ff8f8f" opacity="0.85"/>
+  <circle cx="38" cy="77" r="3.5" fill="#ffd6d6"/>
+</svg>

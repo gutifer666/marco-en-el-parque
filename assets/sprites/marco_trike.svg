@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Sombra de contacto en el suelo -->
+  <ellipse cx="64" cy="107" rx="50" ry="12" fill="#183015" opacity="0.22"/>
+
+  <!-- Rueda trasera lejana (superior izquierda) -->
+  <g stroke="#1c2026" stroke-width="3.5" stroke-linejoin="round">
+    <ellipse cx="32" cy="74" rx="11" ry="8" fill="#252c35"/>
+    <ellipse cx="32" cy="74" rx="5" ry="3.5" fill="#7c8794" stroke-width="2"/>
+  </g>
+
+  <!-- Chasis negro del triciclo -->
+  <path d="M30 88 L78 86 L98 70" fill="none" stroke="#1c2026" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 88 L78 86 L98 70" fill="none" stroke="#363f4b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Rueda delantera (derecha) -->
+  <g stroke="#1c2026" stroke-width="3.5" stroke-linejoin="round">
+    <ellipse cx="105" cy="91" rx="14" ry="11" fill="#232931"/>
+    <path d="M97 86 Q105 83 113 86 M96 94 Q105 97 114 94" fill="none" stroke="#454f5e" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="105" cy="91" rx="6.5" ry="5" fill="#c7d0da" stroke-width="2.2"/>
+    <circle cx="105" cy="91" r="2.2" fill="#232931" stroke="none"/>
+  </g>
+
+  <!-- Rueda trasera cercana (inferior izquierda) -->
+  <g stroke="#1c2026" stroke-width="3.5" stroke-linejoin="round">
+    <ellipse cx="34" cy="99" rx="14" ry="10.5" fill="#232931"/>
+    <path d="M26 95 Q34 92 42 95 M26 103 Q34 106 42 103" fill="none" stroke="#454f5e" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="34" cy="99" rx="6.5" ry="4.8" fill="#c7d0da" stroke-width="2.2"/>
+    <circle cx="34" cy="99" r="2.2" fill="#232931" stroke="none"/>
+  </g>
+
+  <!-- Pedal superior y pie lejano -->
+  <g stroke="#1c2026" stroke-width="3" stroke-linejoin="round">
+    <rect x="82" y="65" width="14" height="9" rx="3.5" fill="#3a4350"/>
+    <ellipse cx="85" cy="68" rx="6.5" ry="4.5" fill="#7d8794"/>
+  </g>
+
+  <!-- Pierna superior (pantalón beige) -->
+  <path d="M56 71 Q71 67 82 68" fill="none" stroke="#1c2026" stroke-width="14" stroke-linecap="round"/>
+  <path d="M56 71 Q71 67 82 68" fill="none" stroke="#cca886" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Capota trasera gris plegada -->
+  <g stroke="#1c2026" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M12 48 C10 66 15 84 26 91 L44 82 C36 69 34 50 38 35 C26 32 15 38 12 48 Z" fill="#828b96"/>
+    <path d="M18 41 C16 58 20 75 30 85" fill="none" stroke="#5f6873" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M26 37 C24 54 27 71 36 82" fill="none" stroke="#a6b0bc" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Respaldo acolchado gris -->
+    <path d="M28 45 C26 62 30 80 42 89 L56 83 C49 71 48 56 50 43 Z" fill="#636c77"/>
+    <!-- Bisagra negra de la capota -->
+    <circle cx="33" cy="84" r="4.5" fill="#252c35"/>
+  </g>
+
+  <!-- Pierna cercana (pantalón beige) y pie en pedal inferior -->
+  <path d="M56 80 Q71 89 86 90" fill="none" stroke="#1c2026" stroke-width="15" stroke-linecap="round"/>
+  <path d="M56 80 Q71 89 86 90" fill="none" stroke="#dfc09f" stroke-width="9" stroke-linecap="round"/>
+  <g stroke="#1c2026" stroke-width="3" stroke-linejoin="round">
+    <rect x="84" y="88" width="16" height="10" rx="4" fill="#3a4350"/>
+    <path d="M88 91 L88 95 M92 91 L92 95 M96 91 L96 95" stroke="#8f9aa8" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="84" cy="91" rx="7.5" ry="5" fill="#8893a1"/>
+  </g>
+
+  <!-- Torso de Marco (sudadera beige con capucha) -->
+  <g stroke="#1c2026" stroke-width="3.5" stroke-linejoin="round">
+    <!-- Capucha doblada detrás de la nuca -->
+    <path d="M32 52 C29 63 34 73 44 74 C49 69 51 58 45 50 Z" fill="#c7a27d"/>
+    <!-- Cuerpo de la sudadera -->
+    <path d="M39 55 C38 69 44 83 58 84 C69 84 74 75 72 62 C70 53 62 49 52 50 Z" fill="#e2c3a3"/>
+    <!-- Sombra suave de la sudadera -->
+    <path d="M43 74 C49 81 60 82 67 77" fill="none" stroke="#c8a27c" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Detalle deportivo minimalista en el pecho -->
+    <circle cx="57" cy="66" r="5" fill="#fff4e6" stroke="#6c523b" stroke-width="1.8"/>
+    <path d="M54 67 L57 63 L60 67" fill="none" stroke="#6c523b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Barra protectora gris acolchada alrededor de Marco -->
+  <path d="M43 52 C56 46 72 52 74 66 C76 79 65 88 51 86" fill="none" stroke="#1c2026" stroke-width="10.5" stroke-linecap="round"/>
+  <path d="M43 52 C56 46 72 52 74 66 C76 79 65 88 51 86" fill="none" stroke="#bcc5cf" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Correa central gris oscuro -->
+  <path d="M68 65 L78 65" stroke="#1c2026" stroke-width="9" stroke-linecap="round"/>
+  <path d="M68 65 L78 65" stroke="#646d78" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Manillar, almohadilla gris, timbre negro y cesta negra delantera -->
+  <g stroke="#1c2026" stroke-width="3.5" stroke-linejoin="round">
+    <!-- Barra vertical de dirección -->
+    <path d="M87 68 L101 86" stroke="#1c2026" stroke-width="8" stroke-linecap="round"/>
+    <path d="M87 68 L101 86" stroke="#3b4452" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Cesta negra delantera -->
+    <path d="M92 50 C102 46 116 50 118 62 C119 73 109 79 97 76 L91 68 Z" fill="#252c35"/>
+    <ellipse cx="105" cy="62" rx="9" ry="10.5" fill="#13171d" stroke="#4b5666" stroke-width="2"/>
+    <path d="M98 52 Q107 49 114 55" fill="none" stroke="#5d697a" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Manillar principal -->
+    <path d="M84 37 L88 79" stroke="#1c2026" stroke-width="9.5" stroke-linecap="round"/>
+    <path d="M84 37 L88 79" stroke="#303844" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Almohadilla central gris del manillar -->
+    <path d="M85.5 49 L87 67" stroke="#8d97a4" stroke-width="6.5" stroke-linecap="round"/>
+    <!-- Puños negros -->
+    <path d="M83.5 34 L84.8 45" stroke="#1b2028" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M87.2 71 L88.4 82" stroke="#1b2028" stroke-width="7.5" stroke-linecap="round"/>
+
+    <!-- Timbre negro en el manillar -->
+    <circle cx="81" cy="40" r="6.8" fill="#1e242c"/>
+    <path d="M77.5 37.5 A4 4 0 0 1 83 36" fill="none" stroke="#8592a3" stroke-width="2" stroke-linecap="round"/>
+    <path d="M74 41 L71 39" stroke="#1c2026" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Brazos de Marco agarrando el manillar / listos para lanzar -->
+  <g stroke="#1c2026" stroke-width="3.2" stroke-linejoin="round">
+    <!-- Brazo superior hacia el manillar -->
+    <path d="M62 54 Q73 48 82 47" fill="none" stroke="#1c2026" stroke-width="11.5" stroke-linecap="round"/>
+    <path d="M62 54 Q73 48 82 47" fill="none" stroke="#dfc09f" stroke-width="6.2" stroke-linecap="round"/>
+    <circle cx="84" cy="47" r="4.8" fill="#f7cfb0"/>
+    <!-- Brazo inferior hacia el puño cercano -->
+    <path d="M62 72 Q73 75 84 74" fill="none" stroke="#1c2026" stroke-width="11.5" stroke-linecap="round"/>
+    <path d="M62 72 Q73 75 84 74" fill="none" stroke="#e5c7a8" stroke-width="6.2" stroke-linecap="round"/>
+    <circle cx="86" cy="74" r="4.8" fill="#f7cfb0"/>
+  </g>
+
+  <!-- Cabeza de Marco (pelo castaño revuelto y sonrisa alegre) -->
+  <g stroke="#1c2026" stroke-width="3.5" stroke-linejoin="round">
+    <!-- Oreja -->
+    <circle cx="38" cy="45" r="5" fill="#f4c5a3"/>
+    <!-- Rostro -->
+    <circle cx="51" cy="41" r="19" fill="#f9d3b4"/>
+    <!-- Mejillas sonrosadas -->
+    <ellipse cx="47" cy="47" rx="3.8" ry="2.4" fill="#f39a9a" stroke="none" opacity="0.7"/>
+    <ellipse cx="64" cy="46" rx="3.4" ry="2.2" fill="#f39a9a" stroke="none" opacity="0.7"/>
+    <!-- Ojos felices -->
+    <circle cx="52" cy="40" r="3" fill="#1e2935" stroke="none"/>
+    <circle cx="53" cy="39" r="1.1" fill="#ffffff" stroke="none"/>
+    <circle cx="63" cy="39.5" r="2.9" fill="#1e2935" stroke="none"/>
+    <circle cx="64" cy="38.5" r="1.1" fill="#ffffff" stroke="none"/>
+    <!-- Cejas expresivas -->
+    <path d="M48 34.5 Q52 33 55 34.5" fill="none" stroke="#5b3b22" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M60 34 Q63.5 32.8 66.5 34.2" fill="none" stroke="#5b3b22" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Sonrisa abierta de niño -->
+    <path d="M51 47.5 Q57.5 54 64 47.5 Z" fill="#d9535f" stroke="#1c2026" stroke-width="2.4"/>
+    <path d="M53.5 48.2 L61.5 48.2" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Pelo castaño revuelto con mechones traviesos -->
+    <path d="M32 41 C30 27 40 18 54 19 C64 20 71 27 70 34 C66 30 62 29 58 31 C55 27 49 28 45 32 C42 35 40 40 39 45 C36 45 33 44 32 41 Z" fill="#734b2c"/>
+    <!-- Mechones sueltos arriba -->
+    <path d="M36 27 Q31 20 38 19 Q41 13 48 18 Q55 13 60 19 Q67 18 67 25" fill="#734b2c"/>
+    <!-- Brillos cálidos en el pelo -->
+    <path d="M41 25 Q49 22 57 25" fill="none" stroke="#9b6c45" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M36 33 Q40 29 45 29" fill="none" stroke="#9b6c45" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

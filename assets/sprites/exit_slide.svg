@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Sombra y zona de llegada de arena clara -->
+  <ellipse cx="96" cy="103" rx="26" ry="11" fill="#ebd29b" stroke="#1e1b18" stroke-width="3"/>
+  <ellipse cx="47" cy="105" rx="34" ry="11" fill="#183015" opacity="0.24"/>
+
+  <!-- Banderín alegre de meta arriba del tobogán -->
+  <g stroke="#1e1b18" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M36 32 L36 10" stroke="#1e1b18" stroke-width="4"/>
+    <path d="M37 11 L61 17 L37 25 Z" fill="#ff4d5a"/>
+    <circle cx="44" cy="18" r="3" fill="#ffd43b" stroke="none"/>
+  </g>
+
+  <!-- Escalera trasera roja y patas azules -->
+  <g stroke="#1e1b18" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Barandilla izquierda de la escalera -->
+    <path d="M16 98 L33 38" stroke="#1e1b18" stroke-width="10"/>
+    <path d="M16 98 L33 38" stroke="#228be6" stroke-width="5"/>
+    <!-- Barandilla derecha de la escalera -->
+    <path d="M32 103 L47 42" stroke="#1e1b18" stroke-width="10"/>
+    <path d="M32 103 L47 42" stroke="#228be6" stroke-width="5"/>
+    <!-- Escalones amarillos -->
+    <path d="M21 84 L36 88 M25 70 L40 74 M29 56 L44 60" stroke="#1e1b18" stroke-width="8"/>
+    <path d="M21 84 L36 88 M25 70 L40 74 M29 56 L44 60" stroke="#ffd43b" stroke-width="4"/>
+    <!-- Pata de soporte delantera -->
+    <path d="M55 56 L55 102" stroke="#1e1b18" stroke-width="10"/>
+    <path d="M55 56 L55 102" stroke="#1c7ed6" stroke-width="5"/>
+  </g>
+
+  <!-- Plataforma superior roja -->
+  <g stroke="#1e1b18" stroke-width="3.8" stroke-linejoin="round">
+    <path d="M31 44 L59 44 L64 56 L34 56 Z" fill="#ff4d5a"/>
+    <!-- Barandilla de seguridad superior -->
+    <path d="M34 44 L34 31 C34 27 56 27 56 31 L56 44" fill="none" stroke="#1e1b18" stroke-width="8"/>
+    <path d="M34 44 L34 31 C34 27 56 27 56 31 L56 44" fill="none" stroke="#ff5e6c" stroke-width="4"/>
+  </g>
+
+  <!-- Rampa curva amarilla brillante del tobogán -->
+  <g stroke="#1e1b18" stroke-width="4" stroke-linejoin="round">
+    <!-- Lateral exterior rojo de la rampa -->
+    <path d="M56 46 C73 48 80 78 96 89 L115 92 L113 102 L90 99 C70 89 65 61 52 57 Z" fill="#e63946"/>
+    <!-- Superficie deslizante amarilla viva -->
+    <path d="M46 47 L63 45 C77 48 83 78 99 88 L116 90 L102 101 L83 97 C68 86 62 58 46 47 Z" fill="#ffd43b"/>
+    <!-- Borde superior protector rojo -->
+    <path d="M46 47 C62 54 68 85 84 96 L102 101" fill="none" stroke="#ff4d5a" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M46 47 C62 54 68 85 84 96 L102 101" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+    <!-- Brillo deslizante en la rampa -->
+    <path d="M62 53 C73 61 77 79 92 90" fill="none" stroke="#fff6b8" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+</svg>

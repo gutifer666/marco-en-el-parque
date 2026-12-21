@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Sombra -->
+  <ellipse cx="62" cy="103" rx="45" ry="12" fill="#183015" opacity="0.24"/>
+
+  <!-- Colita verde -->
+  <path d="M21 76 L9 81 L22 86 Z" fill="#52c459" stroke="#1e1b18" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Patas rechonchas -->
+  <g stroke="#1e1b18" stroke-width="3.8" stroke-linejoin="round" fill="#57c95e">
+    <ellipse cx="36" cy="94" rx="11" ry="8"/>
+    <ellipse cx="78" cy="95" rx="11" ry="8"/>
+    <!-- Uñitas simpáticas -->
+    <path d="M43 96 L46 97 M85 97 L88 98" stroke="#e9f7b5" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Cuello y cabeza amigable -->
+  <g stroke="#1e1b18" stroke-width="4" stroke-linejoin="round">
+    <path d="M84 68 C92 67 96 59 99 54 C103 47 115 47 119 56 C122 64 117 75 107 78 C99 80 91 81 84 80 Z" fill="#63d168"/>
+    <!-- Mejilla -->
+    <ellipse cx="106" cy="67" rx="4" ry="2.6" fill="#ff9494" stroke="none" opacity="0.75"/>
+    <!-- Ojo alegre -->
+    <circle cx="107" cy="58" r="5" fill="#ffffff" stroke-width="2.6"/>
+    <circle cx="108.5" cy="58" r="2.6" fill="#1e1b18" stroke="none"/>
+    <circle cx="109.5" cy="56.8" r="1" fill="#ffffff" stroke="none"/>
+    <!-- Sonrisa -->
+    <path d="M107 71 Q113 73 117 68" fill="none" stroke="#1e1b18" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Caparazón bien marcado (verde esmeralda oscuro + borde amarillo cálido para alto contraste con césped) -->
+  <g stroke="#1e1b18" stroke-width="4" stroke-linejoin="round">
+    <!-- Borde inferior amarillo crema del caparazón -->
+    <path d="M19 80 C21 88 37 92 57 92 C78 92 92 87 94 79 Z" fill="#f4d35e"/>
+    <!-- Cúpula principal -->
+    <path d="M20 79 C20 46 39 32 58 32 C79 32 94 47 94 79 C75 84 39 84 20 79 Z" fill="#1d7a46"/>
+    <!-- Placas hexagonales bien definidas -->
+    <polygon points="44,44 58,39 72,44 74,58 58,64 42,58" fill="#2ba85f" stroke-width="3.2"/>
+    <polygon points="26,57 42,58 46,74 26,75" fill="#259453" stroke-width="3.2"/>
+    <polygon points="74,58 89,57 88,75 69,74" fill="#259453" stroke-width="3.2"/>
+    <polygon points="46,74 58,64 69,74 66,81 49,81" fill="#32ba6b" stroke-width="3.2"/>
+    <!-- Brillo cartoon en la placa central -->
+    <path d="M48 47 Q57 43 66 47" fill="none" stroke="#9bf2b7" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+</svg>
